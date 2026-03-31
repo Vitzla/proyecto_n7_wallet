@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block titulo_web %}
+Cerrar sesión
+{% endblock %}
+
+{% block titulo_pagina %}
+Sesión cerrada
+{% endblock %}
+
+{% block content_main %}
+<div class="container mt-4">
+    <div class="alert alert-success">
+        Has cerrado sesión correctamente.
+    </div>
+
+    <a href="{% url 'login' %}" class="btn btn-primary">
+        Volver a iniciar sesión
+    </a>
+</div>
+{% endblock %}

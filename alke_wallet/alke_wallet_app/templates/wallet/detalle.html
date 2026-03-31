@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block titulo_web %}
+Mi Wallet
+{% endblock %}
+
+{% block titulo_pagina %}
+Mi Wallet
+{% endblock %}
+
+{% block content_main %}
+<div class="container">
+
+    <h3 class="mb-4">Mi Wallet</h3>
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+
+            <h5>Saldo disponible</h5>
+
+            <div class="alert alert-success fs-4">
+                ${{ wallet.balance }}
+            </div>
+
+        </div>
+    </div>
+
+</div>
+{% endblock %}

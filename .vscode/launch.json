@@ -1,0 +1,22 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: AlkeWallet",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}\\alke_wallet\\manage.py",
+            "python": "C:\\Users\\Zerao\\Documents\\Cursos\\Curso Sence\\M6\\proyecto_wallet\\alke_entorno\\Scripts\\python.exe",
+            "args": [
+                "runserver",
+                "127.0.0.1:8000",
+            ],
+            "django": true,
+            "console": "integratedTerminal",
+            //"justMyCode": true
+        }
+    ]
+}

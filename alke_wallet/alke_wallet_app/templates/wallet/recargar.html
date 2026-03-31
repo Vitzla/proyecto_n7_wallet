@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+
+{% block titulo_web %}
+Recargar Wallet
+{% endblock %}
+
+{% block titulo_pagina %}
+Recargar saldo
+{% endblock %}
+
+{% block content_main %}
+<div class="container">
+
+    <h3 class="mb-4">Recargar saldo</h3>
+
+    {% if messages %}
+    {% for msg in messages %}
+    <div class="alert alert-success">
+        {{ msg }}
+    </div>
+    {% endfor %}
+    {% endif %}
+
+    <div class="card p-4 shadow-sm">
+
+        <p>Saldo actual:</p>
+        <div class="alert alert-success">
+            ${{ wallet.balance }}
+        </div>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <div class="mb-3">
+                {{ form.monto.label_tag }}
+                {{ form.monto }}
+            </div>
+
+            <div class="mb-3">
+                {{ form.origen.label_tag }}
+                {{ form.origen }}
+            </div>
+
+            <div class="mb-3">
+                {{ form.cuenta_bancaria.label_tag }}
+                {{ form.cuenta_bancaria }}
+            </div>
+
+            <div class="mb-3">
+                {{ form.tarjeta.label_tag }}
+                {{ form.tarjeta }}
+            </div>
+
+            <button class="btn btn-primary w-100" type="submit">
+                Recargar
+            </button>
+        </form>
+
+    </div>
+
+</div>
+{% endblock %}

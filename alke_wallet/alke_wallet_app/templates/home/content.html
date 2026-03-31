@@ -1,0 +1,69 @@
+<!--begin::Row-->
+<div class="row">
+
+    <!-- WALLET SALDO -->
+    <div class="col-lg-3 col-6">
+        <div class="small-box text-bg-success">
+            <div class="inner">
+                <h3>${{ wallet.saldo }}</h3>
+                <p>Saldo disponible</p>
+            </div>
+            <svg class="small-box-icon" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M2 6h20v12H2z"></path>
+            </svg>
+            <a href="{% url 'wallet_detalle' %}" class="small-box-footer link-light">
+                Ver wallet <i class="bi bi-link-45deg"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- COMPRAS (ESTÁTICO POR AHORA) -->
+    <div class="col-lg-3 col-6">
+        <div class="small-box text-bg-primary">
+            <div class="inner">
+                <h3>$478.650</h3>
+                <p>Compras del mes</p>
+            </div>
+            <svg class="small-box-icon" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M2.25 2.25h1.386l2.558 9.592"></path>
+            </svg>
+            <a href="{% url 'compras' %}" class="small-box-footer link-light">
+                Detalle <i class="bi bi-link-45deg"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- USUARIO -->
+    <div class="col-lg-3 col-6">
+        <div class="small-box text-bg-warning">
+            <div class="inner">
+                <h3>{{ request.user.username }}</h3>
+                <p>Usuario activo</p>
+            </div>
+            <svg class="small-box-icon" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 12a5 5 0 100-10 5 5 0 000 10z"></path>
+            </svg>
+            <a href="#" class="small-box-footer link-dark">
+                Perfil <i class="bi bi-link-45deg"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- FECHA -->
+    <div class="col-lg-3 col-6">
+        <div class="small-box text-bg-danger">
+            <div class="inner">
+                <h3>{{ hoy }}</h3>
+                <p>Fecha actual</p>
+            </div>
+            <svg class="small-box-icon" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M6 2v2M18 2v2M2 10h20"></path>
+            </svg>
+            <a href="#" class="small-box-footer link-light">
+                Info <i class="bi bi-link-45deg"></i>
+            </a>
+        </div>
+    </div>
+
+</div>
+<!--end::Row-->

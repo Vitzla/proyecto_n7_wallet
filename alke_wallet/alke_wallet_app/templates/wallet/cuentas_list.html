@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block titulo_web %}
+Cuentas Bancarias
+{% endblock %}
+
+{% block titulo_pagina %}
+Cuentas Bancarias
+{% endblock %}
+
+{% block content_main %}
+<div class="container">
+    <h3>Mis cuentas bancarias</h3>
+
+    {% if cuentas %}
+    <ul class="list-group">
+        {% for cuenta in cuentas %}
+        <li class="list-group-item">
+            {{ cuenta.banco }} - {{ cuenta.numero }}
+        </li>
+        {% endfor %}
+    </ul>
+    {% else %}
+    <div class="alert alert-warning mt-3">
+        No tienes cuentas registradas.
+    </div>
+    {% endif %}
+</div>
+{% endblock %}
